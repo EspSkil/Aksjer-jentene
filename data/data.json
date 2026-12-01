@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-30T23:58:10",
+    "updated": "2026-12-01T23:58:18",
     "timeZone": "Europe/Oslo",
     "version": "2.6",
     "nextEarningsDate": "2027-01-28",
@@ -14,23 +14,23 @@
       "company": "McDonalds",
       "ticker": "MCD",
       "shares": 4,
-      "stockValueNOK": 10952.263752209474,
+      "stockValueNOK": 10652.843543041992,
       "fundValueNOK": 66695,
       "equityFundValueNOK": 0,
       "fixedIncomeFundValueNOK": 66695,
       "cashNOK": 798,
-      "totalValueNOK": 78445.26375220947,
+      "totalValueNOK": 78145.84354304199,
       "allocation": {
-        "stockPct": 0.13961663494185134,
-        "fundPct": 0.8502106667736391,
+        "stockPct": 0.1363200275287131,
+        "fundPct": 0.8534682969192728,
         "equityFundPct": 0,
-        "fixedIncomeFundPct": 0.8502106667736391,
-        "cashPct": 0.010172698284509544
+        "fixedIncomeFundPct": 0.8534682969192728,
+        "cashPct": 0.010211675552014089
       },
       "stockPerformance": {
         "costNOK": 9174.165599999998,
-        "gainNOK": 1778.0981522094753,
-        "returnPct": 0.19381578987515502
+        "gainNOK": 1478.6779430419938,
+        "returnPct": 0.161178466523647
       },
       "fundPerformance": {
         "startDate": "2026-09-24",
@@ -72,23 +72,23 @@
       "company": "Adidas",
       "ticker": "ADS",
       "shares": 6,
-      "stockValueNOK": 10953.482007659912,
+      "stockValueNOK": 11028.2616,
       "fundValueNOK": 61053,
       "equityFundValueNOK": 0,
       "fixedIncomeFundValueNOK": 61053,
       "cashNOK": 682,
-      "totalValueNOK": 72688.48200765991,
+      "totalValueNOK": 72763.2616,
       "allocation": {
-        "stockPct": 0.15069075189251624,
-        "fundPct": 0.8399267437386605,
+        "stockPct": 0.15156359620910673,
+        "fundPct": 0.8390635419234698,
         "equityFundPct": 0,
-        "fixedIncomeFundPct": 0.8399267437386605,
-        "cashPct": 0.009382504368823258
+        "fixedIncomeFundPct": 0.8390635419234698,
+        "cashPct": 0.009372861867423492
       },
       "stockPerformance": {
         "costNOK": 9667.525,
-        "gainNOK": 1285.957007659912,
-        "returnPct": 0.1330182241742237
+        "gainNOK": 1360.7366000000002,
+        "returnPct": 0.14075335724500326
       },
       "fundPerformance": {
         "startDate": "2026-09-24",
@@ -129,18 +129,18 @@
   },
   "market": {
     "latest": {
-      "date": "2026-11-30",
-      "mcdUSD": 278.4200134277344,
-      "usdNok": 9.8343,
-      "mcdNOK": 2738.0659380523684,
-      "sp500": 7344.72998046875,
-      "adsEUR": 170.39999389648438,
-      "eurNok": 10.7135,
-      "adsNOK": 1825.5803346099854,
-      "stoxx600": 643.9199829101562,
-      "ticker2": 170.39999389648438,
-      "ticker2FxNok": 10.7135,
-      "ticker2NOK": 1825.5803346099854
+      "date": "2026-12-01",
+      "mcdUSD": 271.82000732421875,
+      "usdNok": 9.7977,
+      "mcdNOK": 2663.210885760498,
+      "sp500": 7404.2001953125,
+      "adsEUR": 172,
+      "eurNok": 10.6863,
+      "adsNOK": 1838.0436,
+      "stoxx600": 648.760009765625,
+      "ticker2": 172,
+      "ticker2FxNok": 10.6863,
+      "ticker2NOK": 1838.0436
     },
     "history": [
       {
@@ -10390,6 +10390,20 @@
         "ticker2": 170.39999389648438,
         "ticker2FxNok": 10.7135,
         "ticker2NOK": 1825.5803346099854
+      },
+      {
+        "date": "2026-12-01",
+        "mcdUSD": 271.82000732421875,
+        "usdNok": 9.7977,
+        "mcdNOK": 2663.210885760498,
+        "sp500": 7404.2001953125,
+        "adsEUR": 172,
+        "eurNok": 10.6863,
+        "adsNOK": 1838.0436,
+        "stoxx600": 648.760009765625,
+        "ticker2": 172,
+        "ticker2FxNok": 10.6863,
+        "ticker2NOK": 1838.0436
       }
     ],
     "purchaseMarkers": [
@@ -10418,39 +10432,39 @@
     ],
     "performance": {
       "mcdUSD": {
-        "oneMonth": 0.0786456636237367,
-        "ytd": -0.08190989757300426,
-        "oneYear": -0.1071130559680743,
-        "total": -0.06268514200628827
+        "oneMonth": 0.05307613693705293,
+        "ytd": -0.10367342026304327,
+        "oneYear": -0.10458872495295746,
+        "total": -0.08490439164826868
       },
       "mcdNOK": {
-        "oneMonth": 0.14924108359243715,
-        "ytd": -0.10305148028553224,
-        "oneYear": -0.13672204238338426,
-        "total": -0.10481247069878319
+        "oneMonth": 0.11782237295705,
+        "ytd": -0.12757285042978106,
+        "oneYear": -0.13201635950962098,
+        "total": -0.12928569772579102
       },
       "sp500": {
-        "oneMonth": -0.03104718679478069,
-        "ytd": 0.07089915832434324,
-        "oneYear": 0.07236583955327092,
-        "total": 0.5485964834254338
+        "oneMonth": -0.023201584284136323,
+        "ytd": 0.07957021950574772,
+        "oneYear": 0.08683435364549386,
+        "total": 0.5611354556981365
       },
       "adsEUR": {
-        "oneMonth": 0.010975917005225266,
-        "ytd": 0.017921147606821952,
-        "oneYear": 0.06234414202318228,
-        "total": -0.0648666844750071
+        "oneMonth": 0.02046868517221423,
+        "ytd": 0.02747912945779518,
+        "oneYear": 0.06732861628580133,
+        "total": -0.05608605615321427
       },
       "adsNOK": {
-        "oneMonth": 0.05033848786224615,
-        "ytd": -0.07568773870528567,
-        "oneYear": -0.032562032762517346,
-        "total": -0.11194869690404541
+        "oneMonth": 0.05750916508493353,
+        "ytd": -0.06937744449507688,
+        "oneYear": -0.03102592878982602,
+        "total": -0.10588595682046664
       },
       "stoxx600": {
-        "oneMonth": -0.004375751201923128,
-        "ytd": 0.0862713841320546,
-        "oneYear": 0.11708271792223579,
+        "oneMonth": 0.003107862026478614,
+        "ytd": 0.09443634687752644,
+        "oneYear": 0.12774868798874173,
         "total": null
       }
     }
@@ -11400,8 +11414,8 @@
       },
       {
         "VALUATION - STATUS": "Aksjekurs lokal",
-        "McDonalds": 278.4200134277344,
-        "Adidas": 170.39999389648438
+        "McDonalds": 271.82000732421875,
+        "Adidas": 172
       },
       {
         "VALUATION - STATUS": "Valuta",
@@ -11410,8 +11424,8 @@
       },
       {
         "VALUATION - STATUS": "Kurs NOK",
-        "McDonalds": 2738.0659380523684,
-        "Adidas": 1825.5803346099854
+        "McDonalds": 2663.210885760498,
+        "Adidas": 1838.0436
       },
       {
         "VALUATION - STATUS": "EPS TTM",
@@ -11420,8 +11434,8 @@
       },
       {
         "VALUATION - STATUS": "P/E TTM",
-        "McDonalds": 22.61738533125381,
-        "Adidas": 18.362068307810816
+        "McDonalds": 22.081235363462127,
+        "Adidas": 18.534482758620687
       },
       {
         "VALUATION - STATUS": "FCF Yield",
