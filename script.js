@@ -117,6 +117,10 @@ function renderPE(){
  const ads=currentPerson==='Malin',all=DATA?.valuation?.history||[];
  const rows=all.map(x=>({date:x.date,peTtm:ads?x.ticker2PeTtm:x.peTtm})).filter(x=>x.date&&financialNumber(x.peTtm)&&Number(x.peTtm)>0);
  const latestPrice=DATA?.market?.latest?.[ads?'adsEUR':'mcdUSD'];
+ const yieldRow=(DATA?.valuation?.currentRaw||[]).find(r=>r['VALUATION - STATUS']==='Dividend Yield');
+ const dy=yieldRow?.[ads?'Adidas':'McDonalds'];
+ setText('stockDividendYield',financialNumber(dy)?sharePct(dy):'–');
+ setText('stockDividendHelp',ads?'Siste årsutbytte / aksjekurs':'Siste kvartalsutbytte × 4 / aksjekurs');
  // Current trailing EPS is calculated from the latest four quarterly earnings in JSON.
  const quarters=companyIncome().filter(x=>/^Q\d 20\d{2}$/.test(x.period)&&financialNumber(x.eps));
  const trailing=quarters.slice(-4);
