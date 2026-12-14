@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-13T23:58:10",
+    "updated": "2026-12-14T20:48:51",
     "timeZone": "Europe/Oslo",
     "version": "2.6",
     "nextEarningsDate": "2027-01-28",
@@ -15,17 +15,17 @@
       "ticker": "MCD",
       "shares": 4,
       "stockValueNOK": 11252.558023596192,
-      "fundValueNOK": 66695,
+      "fundValueNOK": 67100,
       "equityFundValueNOK": 0,
-      "fixedIncomeFundValueNOK": 66695,
+      "fixedIncomeFundValueNOK": 67100,
       "cashNOK": 798,
-      "totalValueNOK": 78745.5580235962,
+      "totalValueNOK": 79150.5580235962,
       "allocation": {
-        "stockPct": 0.1428976859904193,
-        "fundPct": 0.8469684090627025,
+        "stockPct": 0.14216650273320375,
+        "fundPct": 0.8477514457951931,
         "equityFundPct": 0,
-        "fixedIncomeFundPct": 0.8469684090627025,
-        "cashPct": 0.010133904946878125
+        "fixedIncomeFundPct": 0.8477514457951931,
+        "cashPct": 0.010082051471603041
       },
       "stockPerformance": {
         "costNOK": 9174.165599999998,
@@ -34,12 +34,12 @@
       },
       "fundPerformance": {
         "startDate": "2026-09-24",
-        "latestDate": "2026-11-01",
+        "latestDate": "2026-12-14",
         "startValueNOK": 66660,
-        "currentValueNOK": 66695,
+        "currentValueNOK": 67100,
         "netFlowsNOK": 0,
-        "gainNOK": 35,
-        "returnPct": 0.000525052505250525
+        "gainNOK": 440,
+        "returnPct": 0.006600660066006601
       },
       "history": [
         {
@@ -65,6 +65,14 @@
           "fixedIncomeFundValueNOK": 66695,
           "cashNOK": 798,
           "totalValueNOK": 77022.99671572266
+        },
+        {
+          "date": "2026-12-14",
+          "stockValueNOK": 11252.558023596192,
+          "equityFundValueNOK": 0,
+          "fixedIncomeFundValueNOK": 67100,
+          "cashNOK": 798,
+          "totalValueNOK": 79150.5580235962
         }
       ]
     },
@@ -73,17 +81,17 @@
       "ticker": "ADS",
       "shares": 6,
       "stockValueNOK": 10609.086992797853,
-      "fundValueNOK": 61053,
+      "fundValueNOK": 61424,
       "equityFundValueNOK": 0,
-      "fixedIncomeFundValueNOK": 61053,
+      "fixedIncomeFundValueNOK": 61424,
       "cashNOK": 682,
-      "totalValueNOK": 72344.08699279785,
+      "totalValueNOK": 72715.08699279785,
       "allocation": {
-        "stockPct": 0.14664760360931822,
-        "fundPct": 0.8439252264815793,
+        "stockPct": 0.14589939215569725,
+        "fundPct": 0.8447215363447728,
         "equityFundPct": 0,
-        "fixedIncomeFundPct": 0.8439252264815793,
-        "cashPct": 0.009427169909102535
+        "fixedIncomeFundPct": 0.8447215363447728,
+        "cashPct": 0.00937907149953007
       },
       "stockPerformance": {
         "costNOK": 9667.525,
@@ -92,12 +100,12 @@
       },
       "fundPerformance": {
         "startDate": "2026-09-24",
-        "latestDate": "2026-11-01",
+        "latestDate": "2026-12-14",
         "startValueNOK": 60800,
-        "currentValueNOK": 61053,
+        "currentValueNOK": 61424,
         "netFlowsNOK": 0,
-        "gainNOK": 253,
-        "returnPct": 0.004161184210526316
+        "gainNOK": 624,
+        "returnPct": 0.010263157894736842
       },
       "history": [
         {
@@ -123,6 +131,14 @@
           "fixedIncomeFundValueNOK": 61053,
           "cashNOK": 682,
           "totalValueNOK": 72163.52578881836
+        },
+        {
+          "date": "2026-12-14",
+          "stockValueNOK": 10609.086992797853,
+          "equityFundValueNOK": 0,
+          "fixedIncomeFundValueNOK": 61424,
+          "cashNOK": 682,
+          "totalValueNOK": 72715.08699279785
         }
       ]
     }
@@ -10703,6 +10719,17 @@
         "revenueGrowthYoY": 0.03741049247406103,
         "operatingIncomeGrowthYoY": 0.03279702970297027,
         "epsGrowthYoY": 0.0573248407643312
+      },
+      {
+        "period": "Q3 2026",
+        "revenue": 7157,
+        "operatingIncome": 3595,
+        "operatingMargin": 0.5023054352382283,
+        "netIncome": 2486,
+        "eps": 3.51,
+        "revenueGrowthYoY": 0.011161345012715485,
+        "operatingIncomeGrowthYoY": 0.07089663389931489,
+        "epsGrowthYoY": 0.10377358490566024
       }
     ],
     "balanceMCD": [
@@ -10761,6 +10788,14 @@
         "longTermDebt": 39863,
         "equity": -1023,
         "netDebt": 39041
+      },
+      {
+        "period": "Q3 2026",
+        "cash": 1193,
+        "totalAssets": 60657,
+        "longTermDebt": 39820,
+        "equity": -343,
+        "netDebt": 38627
       }
     ],
     "cashFlowMCD": [
@@ -10819,6 +10854,22 @@
         "capex": -1516,
         "freeCashFlow": 3706,
         "dividendsPaid": -2640
+      },
+      {
+        "period": "9M 2025",
+        "netIncome": 6399,
+        "cashFromOperations": 7854,
+        "capex": -2306,
+        "freeCashFlow": 5548,
+        "dividendsPaid": -3792
+      },
+      {
+        "period": "9M 2026",
+        "netIncome": 6831,
+        "cashFromOperations": 8254,
+        "capex": -2401,
+        "freeCashFlow": 5853,
+        "dividendsPaid": -3954
       }
     ],
     "incomeADS": [
@@ -11404,6 +11455,19 @@
         "loyaltySalesTtmBn": 40,
         "newRestaurantOpenings": null,
         "operatingMargin": 0.47
+      },
+      {
+        "period": "Q3 2026",
+        "globalComparableSales": 0.015,
+        "usComparableSales": -0.002,
+        "iomComparableSales": 0.014,
+        "idlComparableSales": 0.042,
+        "systemwideSalesBn": null,
+        "systemwideSalesGrowth": 0.04,
+        "loyaltyUsersM": null,
+        "loyaltySalesTtmBn": 41,
+        "newRestaurantOpenings": null,
+        "operatingMargin": 0.5023054352382283
       }
     ],
     "ads": [
@@ -11541,12 +11605,12 @@
       },
       {
         "VALUATION - STATUS": "EPS TTM",
-        "McDonalds": 12.309999999999999,
+        "McDonalds": 12.639999999999999,
         "Adidas": 9.280000000000001
       },
       {
         "VALUATION - STATUS": "P/E TTM",
-        "McDonalds": 23.05280250034906,
+        "McDonalds": 22.450949270513995,
         "Adidas": 17.764009278396077
       },
       {
@@ -11556,22 +11620,22 @@
       },
       {
         "VALUATION - STATUS": "Dividend Yield",
-        "McDonalds": "",
-        "Adidas": ""
+        "McDonalds": "#ERROR!",
+        "Adidas": "#ERROR!"
       },
       {
         "VALUATION - STATUS": "Revenue growth latest qtr",
-        "McDonalds": 0.03741049247406103,
+        "McDonalds": 0.011161345012715485,
         "Adidas": 0.0938159879336351
       },
       {
         "VALUATION - STATUS": "EPS growth latest qtr",
-        "McDonalds": 0.0573248407643312,
+        "McDonalds": 0.10377358490566024,
         "Adidas": 0.5797665369649805
       },
       {
         "VALUATION - STATUS": "Operating margin",
-        "McDonalds": 0.47,
+        "McDonalds": 0.5023054352382283,
         "Adidas": 0.138996138996139
       }
     ],
@@ -11641,9 +11705,9 @@
       },
       {
         "date": "2026-09-30",
-        "mcdPrice": null,
-        "epsTtm": null,
-        "peTtm": null,
+        "mcdPrice": 233.97999572753906,
+        "epsTtm": 12.639999999999999,
+        "peTtm": 18.511075611355942,
         "dividendYield": null,
         "ticker2Price": 145.75,
         "ticker2PeTtm": 15.705818965517242
@@ -11722,10 +11786,10 @@
       },
       {
         "Dato": "2026-09-30",
-        "MCD Price": "",
-        "MCD EPS TTM": "",
-        "MCD P/E TTM": "",
-        "MCD Dividend Yield": "",
+        "MCD Price": 233.97999572753906,
+        "MCD EPS TTM": 12.639999999999999,
+        "MCD P/E TTM": 18.511075611355942,
+        "MCD Dividend Yield": "#ERROR!",
         "ADS Price EUR": 145.75,
         "ADS P/E TTM": 15.705818965517242,
         "ADS EPS TTM": 9.28
@@ -11868,7 +11932,57 @@
       "Verdi NOK": 798,
       "Innskudd/uttak siden sist": 0,
       "Kommentar": "Oppdatert verdi"
+    },
+    {
+      "Dato": "2026-12-14",
+      "Person": "Malin",
+      "Fond": "Likviditetsfond",
+      "Type": "Rentefond",
+      "Verdi NOK": 61424,
+      "Innskudd/uttak siden sist": 0,
+      "Kommentar": "Oppdatert verdi"
+    },
+    {
+      "Dato": "2026-12-14",
+      "Person": "Malin",
+      "Fond": "Kontanter",
+      "Type": "Kontanter",
+      "Verdi NOK": 682,
+      "Innskudd/uttak siden sist": 0,
+      "Kommentar": "Oppdatert verdi"
+    },
+    {
+      "Dato": "2026-12-14",
+      "Person": "Elise",
+      "Fond": "Rentefond",
+      "Type": "Rentefond",
+      "Verdi NOK": 67100,
+      "Innskudd/uttak siden sist": 0,
+      "Kommentar": "Oppdatert verdi"
+    },
+    {
+      "Dato": "2026-12-14",
+      "Person": "Elise",
+      "Fond": "Kontanter",
+      "Type": "Kontanter",
+      "Verdi NOK": 798,
+      "Innskudd/uttak siden sist": 0,
+      "Kommentar": "Oppdatert verdi"
     }
   ],
-  "dividends": []
+  "dividends": [
+    {
+      "Dato": "2026-12-15",
+      "Person": "Elise",
+      "Ticker": "MCD",
+      "Antall aksjer": 4,
+      "Utbytte/aksje lokal": 1.93,
+      "Valuta": "USD",
+      "FX NOK": "",
+      "Brutto NOK": "",
+      "Kildeskatt NOK": "",
+      "Netto NOK": "",
+      "Status": "Forventet – avventer Nordnet"
+    }
+  ]
 }
